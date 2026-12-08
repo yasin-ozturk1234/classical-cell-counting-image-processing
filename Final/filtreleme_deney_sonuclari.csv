@@ -1,0 +1,51 @@
+image_file,method,ground_truth,prediction,absolute_error
+t008.tif,Orijinal,23,21,2
+t008.tif,Gaussian 3x3,23,20,3
+t008.tif,Gaussian 5x5,23,16,7
+t008.tif,Median 3x3,23,26,3
+t008.tif,Sharpening,23,35,12
+t013.tif,Orijinal,23,21,2
+t013.tif,Gaussian 3x3,23,14,9
+t013.tif,Gaussian 5x5,23,11,12
+t013.tif,Median 3x3,23,27,4
+t013.tif,Sharpening,23,28,5
+t019.tif,Orijinal,23,40,17
+t019.tif,Gaussian 3x3,23,27,4
+t019.tif,Gaussian 5x5,23,24,1
+t019.tif,Median 3x3,23,26,3
+t019.tif,Sharpening,23,27,4
+t037.tif,Orijinal,24,41,17
+t037.tif,Gaussian 3x3,24,40,16
+t037.tif,Gaussian 5x5,24,32,8
+t037.tif,Median 3x3,24,36,12
+t037.tif,Sharpening,24,57,33
+t045.tif,Orijinal,24,41,17
+t045.tif,Gaussian 3x3,24,40,16
+t045.tif,Gaussian 5x5,24,37,13
+t045.tif,Median 3x3,24,38,14
+t045.tif,Sharpening,24,61,37
+t048.tif,Orijinal,24,39,15
+t048.tif,Gaussian 3x3,24,36,12
+t048.tif,Gaussian 5x5,24,29,5
+t048.tif,Median 3x3,24,45,21
+t048.tif,Sharpening,24,57,33
+t057.tif,Orijinal,21,44,23
+t057.tif,Gaussian 3x3,21,41,20
+t057.tif,Gaussian 5x5,21,35,14
+t057.tif,Median 3x3,21,38,17
+t057.tif,Sharpening,21,59,38
+t062.tif,Orijinal,21,43,22
+t062.tif,Gaussian 3x3,21,43,22
+t062.tif,Gaussian 5x5,21,37,16
+t062.tif,Median 3x3,21,53,32
+t062.tif,Sharpening,21,50,29
+t071.tif,Orijinal,21,34,13
+t071.tif,Gaussian 3x3,21,34,13
+t071.tif,Gaussian 5x5,21,36,15
+t071.tif,Median 3x3,21,41,20
+t071.tif,Sharpening,21,66,45
+t083.tif,Orijinal,20,29,9
+t083.tif,Gaussian 3x3,20,31,11
+t083.tif,Gaussian 5x5,20,24,4
+t083.tif,Median 3x3,20,30,10
+t083.tif,Sharpening,20,67,47

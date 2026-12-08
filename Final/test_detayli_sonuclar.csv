@@ -1,0 +1,16 @@
+﻿sequence,frame_index,image_file,block_id,baseline_prediction,baseline_time_seconds,final_prediction,time_seconds,image_file_y,block_id_y,ground_truth_count,baseline_error,pipeline_a_error,baseline_absolute_error,pipeline_a_absolute_error,baseline_squared_error,pipeline_a_squared_error,baseline_exact_match,pipeline_a_exact_match
+2,43,t043.tif,test_block_1,74,0.0115823520009143,30,0.0491636719998496,t043.tif,test_block_1,27,47,3,47,3,2209,9,False,False
+2,44,t044.tif,test_block_1,86,0.0110689679986535,32,0.0471264110001357,t044.tif,test_block_1,26,60,6,60,6,3600,36,False,False
+2,45,t045.tif,test_block_1,81,0.0120941799996217,28,0.0431193339991295,t045.tif,test_block_1,26,55,2,55,2,3025,4,False,False
+2,46,t046.tif,test_block_1,83,0.0107734880002681,31,0.0419998010002018,t046.tif,test_block_1,28,55,3,55,3,3025,9,False,False
+2,47,t047.tif,test_block_1,96,0.0107046489993081,30,0.0449212780004018,t047.tif,test_block_1,27,69,3,69,3,4761,9,False,False
+2,62,t062.tif,test_block_2,53,0.010790825001095,37,0.0497107250012049,t062.tif,test_block_2,31,22,6,22,6,484,36,False,False
+2,63,t063.tif,test_block_2,53,0.0107800370005861,34,0.0647841829995741,t063.tif,test_block_2,30,23,4,23,4,529,16,False,False
+2,64,t064.tif,test_block_2,48,0.0108845319991814,34,0.0614706679989467,t064.tif,test_block_2,30,18,4,18,4,324,16,False,False
+2,65,t065.tif,test_block_2,56,0.0108904159988014,34,0.0552965450006013,t065.tif,test_block_2,30,26,4,26,4,676,16,False,False
+2,66,t066.tif,test_block_2,52,0.01096447800046,36,0.0476288310001109,t066.tif,test_block_2,30,22,6,22,6,484,36,False,False
+2,84,t084.tif,test_block_3,51,0.0108652969993272,31,0.0573943259987572,t084.tif,test_block_3,29,22,2,22,2,484,4,False,False
+2,85,t085.tif,test_block_3,53,0.0109703079997416,35,0.0552176620003592,t085.tif,test_block_3,29,24,6,24,6,576,36,False,False
+2,86,t086.tif,test_block_3,57,0.0112186620008287,33,0.0724416840002959,t086.tif,test_block_3,29,28,4,28,4,784,16,False,False
+2,87,t087.tif,test_block_3,59,0.0108210849994065,33,0.0578664799995749,t087.tif,test_block_3,30,29,3,29,3,841,9,False,False
+2,88,t088.tif,test_block_3,60,0.0109427769984904,36,0.0564419680013088,t088.tif,test_block_3,30,30,6,30,6,900,36,False,False

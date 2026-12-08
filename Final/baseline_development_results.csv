@@ -1,0 +1,11 @@
+sequence,frame_index,image_file,ground_truth,baseline_prediction,baseline_error,filtered_prediction,filtered_error
+1,8,t008.tif,23,1021,998,21,2
+1,13,t013.tif,23,1026,1003,21,2
+1,19,t019.tif,23,1013,990,40,17
+1,37,t037.tif,24,952,928,41,17
+1,45,t045.tif,24,748,724,41,17
+1,48,t048.tif,24,872,848,39,15
+1,57,t057.tif,21,733,712,44,23
+1,62,t062.tif,21,648,627,43,22
+1,71,t071.tif,21,702,681,34,13
+1,83,t083.tif,20,679,659,29,9

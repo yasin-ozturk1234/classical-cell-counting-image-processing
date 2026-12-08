@@ -1,0 +1,16 @@
+sequence,frame_index,image_file,group,ground_truth_count
+01,8,t008.tif,development,23
+01,13,t013.tif,development,23
+01,19,t019.tif,development,23
+01,37,t037.tif,development,24
+01,45,t045.tif,development,24
+01,48,t048.tif,development,24
+01,57,t057.tif,development,21
+01,62,t062.tif,development,21
+01,71,t071.tif,development,21
+01,83,t083.tif,development,20
+01,0,t000.tif,validation,23
+01,26,t026.tif,validation,24
+01,28,t028.tif,validation,24
+01,31,t031.tif,validation,24
+01,90,t090.tif,validation,21
