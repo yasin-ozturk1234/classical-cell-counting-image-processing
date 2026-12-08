@@ -34,7 +34,7 @@ Kontrollü deneyler sonucunda üç farklı görüntü işleme pipeline'ı geliş
 
 ## 4. Nihai Test Sonuçları
 
-| Metrik | Baseline | Pipeline A |
+| **Metrik** | **Baseline** | **Pipeline A** |
 |---|---:|---:|
 | MAE | 35,33 | 4,13 |
 | RMSE | 38,90 | 4,38 |
@@ -64,6 +64,12 @@ classical-cell-counting-image-processing/
 │   ├── README.md
 │   └── ... (ön test aşamasına ait dosyalar)
 │
+├── Teknik_Rapor/
+│   ├── README.md
+│   ├── Yasin_Ozturk_Goruntu_Isleme_Teknik_Rapor_Guncel.docx
+│   ├── Yasin_Ozturk_Goruntu_Isleme_Teknik_Rapor_Guncel.pdf
+│   └── Hucre_Sayimi_Ozet_Video.mp4
+│
 ├── deney_sonuclari/
 │   ├── README.md
 │   └── ... (ek CSV ve JSON deney sonuçları)
@@ -79,10 +85,11 @@ classical-cell-counting-image-processing/
 
 - **Final/**: Nihai Jupyter Notebook ve temel nihai deney/test dosyaları.
 - **On_Test/**: Ön test aşamasında gerçekleştirilen kontrollü deneyler, doğrulama çalışmaları ve ilgili dosyalar.
+- **Teknik_Rapor/**: Güncel teknik raporun PDF ve Word sürümleri, çalışmanın özet videosu ve klasör açıklamalarını içeren README dosyası.
 - **deney_sonuclari/**: Yoğunluk dönüşümü, filtreleme, segmentasyon, morfoloji ve pipeline karşılaştırmalarına ait ek CSV ve JSON sonuçları.
 - **rapor_gorselleri/**: Deney, yöntem karşılaştırması ve test değerlendirmelerine ait görseller.
 
-Nihai çalışmanın Jupyter Notebook dosyasına [buradan ulaşabilirsiniz](Final/Classical_Cell_Counting_Image_Processing.ipynb).
+Nihai çalışmanın Jupyter Notebook dosyasına [buradan ulaşabilirsiniz](https://github.com/yasin-ozturk1234/classical-cell-counting-image-processing/blob/main/Final/Classical_Cell_Counting_Image_Processing.ipynb).
 
 ## 6. Kullanılan Teknolojiler
 
