@@ -1,0 +1,4 @@
+Test_Block,Baseline_Exact_Accuracy,Pipeline_A_Exact_Accuracy,Baseline_Avg_Time,Pipeline_A_Avg_Time
+test_block_1,0.0,0.0,0.01124472739975314,0.04526609919994368
+test_block_2,0.0,0.0,0.010862057600024781,0.05577819040008758
+test_block_3,0.0,0.0,0.010963625799558882,0.059872424000059196

@@ -1,0 +1,8 @@
+Yöntem,Ortalama_Tahmin,Ortalama_Gercek,MAE
+Closing 5x5,22.9,22.4,4.7
+Opening -> Closing,24.9,22.4,5.9
+Orijinal,24.4,22.4,7.0
+Closing 3x3,20.5,22.4,7.3
+Opening 5x5,15.2,22.4,7.4
+Closing -> Opening,21.1,22.4,7.9
+Opening 3x3,34.0,22.4,13.2

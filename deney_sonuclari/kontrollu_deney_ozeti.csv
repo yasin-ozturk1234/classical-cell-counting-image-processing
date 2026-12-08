@@ -1,0 +1,16 @@
+Deney_ID,Yontem,MAE,Deney_Grubu,Ortalama_Tahmin,Ortalama_Gercek
+EXP-01,Orijinal,13.7,Filtreleme,35.3,22.4
+EXP-02,Gaussian 3x3,12.6,Filtreleme,32.6,22.4
+EXP-03,Gaussian 5x5,9.5,Filtreleme,28.1,22.4
+EXP-04,Median 3x3,13.6,Filtreleme,36.0,22.4
+EXP-05,Sharpening,28.3,Filtreleme,50.7,22.4
+EXP-06,Fixed Threshold,7.0,Segmentasyon,24.4,22.4
+EXP-07,Otsu Threshold,13.7,Segmentasyon,35.3,22.4
+EXP-08,Adaptive Threshold,87.3,Segmentasyon,109.7,22.4
+EXP-09,Closing 5x5,4.7,Morfoloji,22.9,22.4
+EXP-10,Opening -> Closing,5.9,Morfoloji,24.9,22.4
+EXP-11,Orijinal,7.0,Morfoloji,24.4,22.4
+EXP-12,Closing 3x3,7.3,Morfoloji,20.5,22.4
+EXP-13,Opening 5x5,7.4,Morfoloji,15.2,22.4
+EXP-14,Closing -> Opening,7.9,Morfoloji,21.1,22.4
+EXP-15,Opening 3x3,13.2,Morfoloji,34.0,22.4

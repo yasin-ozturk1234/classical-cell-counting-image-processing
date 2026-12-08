@@ -1,0 +1,4 @@
+Pipeline,Islem_Sirasi,Parametreler,Development_MAE,Secildi,Validation_MAE,Validation_RMSE,Validation_Bias,Validation_Ortalama_Sure
+Pipeline A,Grayscale -> Contrast Stretching -> Gaussian Blur -> Fixed Threshold -> Closing -> CCL,"Percentile 1-99; Gaussian 5x5; threshold 50; Closing 5x5; CCL connectivity 8, min area 20",3.9,Evet,1.6,2.0,0.0,0.0425757745997543
+Pipeline B,Grayscale -> CLAHE -> Median Filter -> Otsu -> Closing -> CCL,"CLAHE clipLimit 2.0, tile 8x8; Median 3x3; Closing 5x5; CCL min area 20",3.6,Hayır,3.8,4.266145801540309,-2.6,0.0241657442002178
+Pipeline C,Grayscale -> Gaussian Blur -> Otsu -> Opening -> Closing -> CCL,Gaussian 3x3; Opening 3x3; Closing 3x3; CCL min area 20,8.4,Hayır,4.6,6.04979338490167,-1.4,0.0141376435996789

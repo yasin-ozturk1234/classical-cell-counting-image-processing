@@ -1,0 +1,5 @@
+method,Ortalama_Tahmin,Ortalama_Gercek,MAE
+Orijinal,35.3,22.4,13.7
+Contrast Stretching,26.7,22.4,5.9
+Histogram Equalization,1587.4,22.4,1565.0
+CLAHE,27.7,22.4,6.7

@@ -1,0 +1,71 @@
+image_file,Yöntem,Gerçek Hücre Sayısı,Tahmini Hücre Sayısı,Mutlak Hata
+t008.tif,Orijinal,23,22,1
+t008.tif,Opening 3x3,23,18,5
+t008.tif,Closing 3x3,23,15,8
+t008.tif,Opening 5x5,23,13,10
+t008.tif,Closing 5x5,23,17,6
+t008.tif,Opening -> Closing,23,13,10
+t008.tif,Closing -> Opening,23,12,11
+t013.tif,Orijinal,23,16,7
+t013.tif,Opening 3x3,23,20,3
+t013.tif,Closing 3x3,23,11,12
+t013.tif,Opening 5x5,23,16,7
+t013.tif,Closing 5x5,23,17,6
+t013.tif,Opening -> Closing,23,20,3
+t013.tif,Closing -> Opening,23,12,11
+t019.tif,Orijinal,23,20,3
+t019.tif,Opening 3x3,23,27,4
+t019.tif,Closing 3x3,23,10,13
+t019.tif,Opening 5x5,23,16,7
+t019.tif,Closing 5x5,23,20,3
+t019.tif,Opening -> Closing,23,22,1
+t019.tif,Closing -> Opening,23,9,14
+t037.tif,Orijinal,24,20,4
+t037.tif,Opening 3x3,24,28,4
+t037.tif,Closing 3x3,24,20,4
+t037.tif,Opening 5x5,24,14,10
+t037.tif,Closing 5x5,24,21,3
+t037.tif,Opening -> Closing,24,23,1
+t037.tif,Closing -> Opening,24,14,10
+t045.tif,Orijinal,24,14,10
+t045.tif,Opening 3x3,24,35,11
+t045.tif,Closing 3x3,24,30,6
+t045.tif,Opening 5x5,24,17,7
+t045.tif,Closing 5x5,24,21,3
+t045.tif,Opening -> Closing,24,30,6
+t045.tif,Closing -> Opening,24,30,6
+t048.tif,Orijinal,24,27,3
+t048.tif,Opening 3x3,24,37,13
+t048.tif,Closing 3x3,24,22,2
+t048.tif,Opening 5x5,24,11,13
+t048.tif,Closing 5x5,24,24,0
+t048.tif,Opening -> Closing,24,22,2
+t048.tif,Closing -> Opening,24,32,8
+t057.tif,Orijinal,21,33,12
+t057.tif,Opening 3x3,21,49,28
+t057.tif,Closing 3x3,21,18,3
+t057.tif,Opening 5x5,21,16,5
+t057.tif,Closing 5x5,21,26,5
+t057.tif,Opening -> Closing,21,33,12
+t057.tif,Closing -> Opening,21,25,4
+t062.tif,Orijinal,21,27,6
+t062.tif,Opening 3x3,21,43,22
+t062.tif,Closing 3x3,21,17,4
+t062.tif,Opening 5x5,21,11,10
+t062.tif,Closing 5x5,21,33,12
+t062.tif,Opening -> Closing,21,31,10
+t062.tif,Closing -> Opening,21,25,4
+t071.tif,Orijinal,21,40,19
+t071.tif,Opening 3x3,21,43,22
+t071.tif,Closing 3x3,21,35,14
+t071.tif,Opening 5x5,21,17,4
+t071.tif,Closing 5x5,21,24,3
+t071.tif,Opening -> Closing,21,32,11
+t071.tif,Closing -> Opening,21,27,6
+t083.tif,Orijinal,20,25,5
+t083.tif,Opening 3x3,20,40,20
+t083.tif,Closing 3x3,20,27,7
+t083.tif,Opening 5x5,20,21,1
+t083.tif,Closing 5x5,20,26,6
+t083.tif,Opening -> Closing,20,23,3
+t083.tif,Closing -> Opening,20,25,5
