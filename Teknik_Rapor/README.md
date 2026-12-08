@@ -1,37 +1,27 @@
-Teknik Rapor
+# Teknik Rapor – Hücre Sayımı ve Görüntü İşleme
 
-Bu klasör, Görüntü İşleme yüksek lisans dersi kapsamında gerçekleştirilen Klasik Görüntü İşleme Yöntemleriyle Mikroskobik Görüntülerde Hücre Segmentasyonu ve Sayımı çalışmasının teknik rapor ve destekleyici materyallerini içermektedir.
+Bu klasör, Fluo-N2DH-GOWT1 veri seti kullanılarak gerçekleştirilen hücre sayımı projesinin teknik raporlarını ve çalışmayı destekleyen ek materyalleri içermektedir.
 
-Klasör İçeriği
+## İçerik
 
-Dosya
+- **Teknik Rapor (PDF):** Çalışmanın yöntemlerini, deney sonuçlarını ve performans değerlendirmelerini içeren nihai rapor.
+- **Teknik Rapor (Word):** PDF raporunun düzenlenebilir DOCX sürümü.
+- **Özet Video:** Hücre sayımı sürecini ve elde edilen sonuçları gösteren kısa video.
 
-Açıklama
+## Çalışmanın Kapsamı
 
-Yasin_Ozturk_Goruntu_Isleme_Teknik_Rapor_Guncel.pdf
+Bu çalışmada klasik görüntü işleme yöntemleri kullanılarak mikroskobik görüntülerde hücre segmentasyonu ve sayımı gerçekleştirilmiştir.
 
-Teknik raporun PDF sürümü
+Kontrast germe, filtreleme, eşikleme, morfolojik işlemler ve bağlı bileşen analizi farklı deneyler kapsamında değerlendirilmiştir.
 
-Yasin_Ozturk_Goruntu_Isleme_Teknik_Rapor_Guncel.docx
+## Nihai Sonuçlar
 
-Teknik raporun düzenlenebilir Word sürümü
+Doğrulama aşamasında en düşük MAE değerini elde eden Pipeline A, nihai yöntem olarak seçilmiştir. Bağımsız test kümesinde baseline yönteme kıyasla MAE değerinde %88,3 iyileşme elde edilmiştir.
 
-Hucre_Sayimi_Ozet_Video.mp4
+## Kod ve Deney Dosyaları
 
-Hücre sayımı işlem sürecini ve elde edilen sonuçları gösteren özet video
+Çalışmanın Jupyter Notebook dosyası, deney sonuçları ve değerlendirme görselleri GitHub deposunun diğer klasörlerinde bulunmaktadır.
 
-Çalışmanın Kapsamı
+Ana notebook: `Final/Classical_Cell_Counting_Image_Processing.ipynb`
 
-Çalışmada Fluo-N2DH-GOWT1 veri seti kullanılarak klasik görüntü işleme yöntemleriyle hücre segmentasyonu ve sayımı gerçekleştirilmiştir.
-
-Kontrast germe, Gaussian filtreleme, eşikleme, morfolojik işlemler ve bağlı bileşen analizi farklı deneyler kapsamında değerlendirilmiştir. Doğrulama sonuçlarına göre seçilen Pipeline A, bağımsız test kümesinde baseline yönteme kıyasla MAE değerinde %88,3 iyileşme sağlamıştır.
-
-Kod ve Deney Dosyaları
-
-Çalışmanın Jupyter Notebook dosyası, deney sonuçları ve görselleri GitHub deposunun diğer klasörlerinde bulunmaktadır.
-
-Ana notebook: Final/Classical_Cell_Counting_Image_Processing.ipynb
-
-Not
-
-Bu klasörde çalışmanın güncel teknik raporu ve özet videosu paylaşılmaktadır. Deneylerin ayrıntıları, kullanılan yöntemler, metrikler ve değerlendirmeler PDF ve Word raporlarında açıklanmıştır.
+Bu klasördeki dosyalar, projenin nihai teknik raporunu ve sonuçlarını belgelemektedir.
